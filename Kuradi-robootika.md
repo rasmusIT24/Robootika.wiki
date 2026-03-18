@@ -30,5 +30,5 @@ Kui auto ei liigu, tee kindlaks et sul on kõik õigesti ühendatud ja konfigure
 Kui ikka ei tööta, jonni.
 
 Ok sul peaks kõik tehtud olema bye.
-<img width="526" height="1142" alt="image" src="https://github.com/user-attachments/assets/c7853184-8ffb-4c83-9089-2ace805d41b6" />
+<img width="526" height="526" alt="image" src="https://github.com/user-attachments/assets/c7853184-8ffb-4c83-9089-2ace805d41b6" />
 
