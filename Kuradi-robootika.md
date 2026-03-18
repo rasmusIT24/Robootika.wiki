@@ -31,5 +31,4 @@ Kui ikka ei tööta, jonni.
 
 Ok sul peaks kõik tehtud olema bye.
 
-[<img width="526" height="526" alt="image" src="https://github.com/user-attachments/assets/c7853184-8ffb-4c83-9089-2ace805d41b6" />
-](https://youtu.be/ndlLAXowUyU?si=nFP27zhUq_akq7_7)
+https://youtu.be/ndlLAXowUyU?si=nFP27zhUq_akq7_7
