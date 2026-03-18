@@ -29,4 +29,6 @@ Pairi Mõlemad pult ja auto.
 Kui auto ei liigu, tee kindlaks et sul on kõik õigesti ühendatud ja konfigureeritud.
 Kui ikka ei tööta, jonni.
 
+Ok sul peaks kõik tehtud olema bye.
+<img width="1504" height="3264" alt="image" src="https://github.com/user-attachments/assets/c3589b84-3fc8-47b6-b59f-071a9e0a9b86" />
 
