@@ -11,6 +11,7 @@ Pane kokku pult, juhend on selle jaoks ka olemas. Lae alla ka json file, tähtis
 (Tee kindlaks et valid õige juhendi!!11!!)
 
 <img width="977" height="215" alt="image" src="https://github.com/user-attachments/assets/9761b5a9-6524-4ea8-b46f-3b76069119a2" />
+
 https://makerworld.com/en/models/1395991-cyberbrick-official-standard-remote#profileId-1446992
 
 Step 3:
